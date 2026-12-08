@@ -2,15 +2,16 @@
 
 ![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0-blue)
 ![Mathlib4 v4.36.0](https://img.shields.io/badge/Mathlib4-v4.36.0-blue)
-![Papers](https://img.shields.io/badge/Papers-13%20archived-brightgreen)
+![Papers](https://img.shields.io/badge/Papers-14%20archived-brightgreen)
 ![Axioms](https://img.shields.io/badge/Kernel-0%20sorry%20%7C%20standard%20axioms%20only-brightgreen)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8085--8815-A6CE39)](https://orcid.org/0009-0003-8085-8815)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-Independent researcher collecting self-contained manuscripts, exact Python verification suites, and **Lean 4.36.0 + Mathlib4** formalizations across algebraic complexity, parameterized and circuit complexity, proof complexity, extended formulations, association schemes, and combinatorics.
+Independent researcher collecting self-contained manuscripts, exact Python verification suites, and **Lean 4.36.0 + Mathlib4** formalizations across algebraic complexity, parameterized and circuit complexity, proof complexity, extended formulations, association schemes, Ehrhart theory, and combinatorics.
 
-Every archived repository is checked with **zero `sorry`**, **zero custom axioms**, and **standard axioms only** (`[propext, Classical.choice, Quot.sound]`). Across the 13 archived releases, the exported Lean libraries total **117 `.lean` files (145,674 lines, non-script)**. A machine-readable index is published in [`catalog.jsonl`](catalog.jsonl).
+Every archived repository is checked with **zero `sorry`**, **zero custom axioms**, and **standard axioms only** (`[propext, Classical.choice, Quot.sound]`). Across the 14 archived releases, the exported Lean libraries total **140 `.lean` files (176,371 lines, non-script)**. A machine-readable index is published in [`catalog.jsonl`](catalog.jsonl).
 
-## Archived Papers (1–13)
+## Archived Papers (1–14)
 
 | # | Topic & Repository (Release) | Primary Source | Zenodo Concept DOI | Proof-Free `Statement.lean` | Verification (`Lean 4.36.0`, `0 sorry`) |
 | ---: | :--- | :--- | :--- | :--- | :--- |
@@ -27,14 +28,15 @@ Every archived repository is checked with **zero `sorry`**, **zero custom axioms
 | 11 | Real-rootedness & interlacing for big-descent polynomials (Conj. 4.4)<br>[`big-descents-real-rooted`](https://github.com/kpcpark/big-descents-real-rooted) (`v1.0.0`) | [`arXiv:2408.15111`](https://arxiv.org/abs/2408.15111) (*Ann. Comb.* 2026) | [`10.5281/zenodo.24854627`](https://doi.org/10.5281/zenodo.24854627)<br>latest: `24854628` | [`BigDescentStatement.lean`](https://github.com/kpcpark/big-descents-real-rooted/blob/v1.0.0/BigDescents/BigDescentStatement.lean) (288L) · [guide](https://github.com/kpcpark/big-descents-real-rooted/blob/v1.0.0/REVIEW_GUIDE.md) | Standard axioms only (`collectAxioms`) · `leanchecker` CI (21,680L) |
 | 12 | Cutwidth parameterized by twin cover (`W[1]`-hard / `XP` dichotomy)<br>[`cutwidth-twin-cover`](https://github.com/kpcpark/cutwidth-twin-cover) (`v1.0.0`) | [`arXiv:2611.34501`](https://arxiv.org/abs/2611.34501) (SOFSEM 2027) | [`10.5281/zenodo.24873524`](https://doi.org/10.5281/zenodo.24873524)<br>latest: `24873525` | [`CutwidthTwinCoverStatement.lean`](https://github.com/kpcpark/cutwidth-twin-cover/blob/v1.0.0/CutwidthTwinCover/CutwidthTwinCoverStatement.lean) (543L) · [guide](https://github.com/kpcpark/cutwidth-twin-cover/blob/v1.0.0/REVIEW_GUIDE.md) | Standard axioms only; Tier 1 choice-free · `leanchecker` CI (9,731L) |
 | 13 | Iterated layerings vs. iterated BFS separations, odd minors & density<br>[`iterated-layerings-bfs`](https://github.com/kpcpark/iterated-layerings-bfs) (`v1.0.0`) | [`arXiv:2612.04784`](https://arxiv.org/abs/2612.04784) | [`10.5281/zenodo.24901386`](https://doi.org/10.5281/zenodo.24901386)<br>latest: `24901387` | [`IteratedLayeringStatement.lean`](https://github.com/kpcpark/iterated-layerings-bfs/blob/v1.0.0/IteratedLayerings/IteratedLayeringStatement.lean) (522L) · [guide](https://github.com/kpcpark/iterated-layerings-bfs/blob/v1.0.0/REVIEW_GUIDE.md) | Standard axioms only; Tier 1 choice-free · `leanchecker` CI (10,883L) |
+| 14 | Real-rootedness, strict interlacing & `d = 1215` single-repair disproof for `(132, 213)`-avoiding permutahedra<br>[`permutahedra-132213-real-rooted`](https://github.com/kpcpark/permutahedra-132213-real-rooted) (`v1.0.0`) | [`arXiv:2609.06096`](https://arxiv.org/abs/2609.06096) | [`10.5281/zenodo.24960700`](https://doi.org/10.5281/zenodo.24960700)<br>latest: `24960701` | [`Permutahedra132213Statement.lean`](https://github.com/kpcpark/permutahedra-132213-real-rooted/blob/v1.0.0/Permutahedra132213/Permutahedra132213Statement.lean) (539L) · [guide](https://github.com/kpcpark/permutahedra-132213-real-rooted/blob/v1.0.0/REVIEW_GUIDE.md) | Standard axioms only; Tier 1 `[propext]` · `specification_checks` · `leanchecker` CI (30,697L) |
 
 *Notes:* Each Zenodo Concept DOI always resolves to the latest archived `Main.pdf` and release snapshot. Exported line counts cover non-script `.lean` files at the listed release tag (including thin root barrel modules).
 
 ## Verification Standards
 
-- **Universal kernel baseline (Papers 1–13):** `leanprover/lean4:v4.36.0` + Mathlib4, zero `sorry`, zero `native_decide`, zero custom axioms, and `standard axioms only` (`[propext, Classical.choice, Quot.sound]`), accompanied by standalone manuscripts (`Main.pdf` on Zenodo and GitHub Releases) and exact zero-error Python verification suites.
-- **Proof-free specification isolation & CI replay (Papers 9–13, 5 papers):** All model definitions and headline propositions are isolated in a single proof-free `*Statement.lean` (`Mathlib`-only imports, zero proof scripts) paired with `REVIEW_GUIDE.md` for line-by-line comparison against the primary source, a fail-closed `Lean.collectAxioms` check in `scripts/check_axioms.lean`, and required sequential `lake env leanchecker -v` `.olean` kernel replay in GitHub Actions CI.
-- **Dual-tier axiom & override guard (Papers 12–13):** Tier 1 restricts computable definitions (reductions, deciders, and helpers) to `[propext, Quot.sound]` (excluding `Classical.choice`) with `!isNoncomputable` and `!isUnsafe`; Tier 2 enforces standard axioms and `!isUnsafe` on headline theorems; Tier 3 rejects `unsafe`, `implemented_by`, `extern`, and `csimp` across exported `.lean` sources.
+- **Universal kernel baseline (Papers 1–14):** `leanprover/lean4:v4.36.0` + Mathlib4, zero `sorry`, zero `native_decide`, zero custom axioms, and `standard axioms only` (`[propext, Classical.choice, Quot.sound]`), accompanied by standalone manuscripts (`Main.pdf` on Zenodo and GitHub Releases) and exact zero-error Python verification suites.
+- **Proof-free specification isolation & CI replay (Papers 9–14, 6 papers):** All model definitions and headline propositions are isolated in a single proof-free `*Statement.lean` (`Mathlib`-only imports, zero proof scripts) paired with `REVIEW_GUIDE.md` for line-by-line comparison against the primary source, a fail-closed `Lean.collectAxioms` check in `scripts/check_axioms.lean`, and required sequential `lake env leanchecker -v` `.olean` kernel replay in GitHub Actions CI.
+- **Dual-tier axiom & override guard (Papers 12–14):** Tier 1 restricts core computable definitions (reductions, deciders, certifiers, and helpers) to `[propext, Quot.sound]` (or `[propext]` on Paper 14's pure-`Nat` certifiers, excluding `Classical.choice`) with `!isNoncomputable` and `!isUnsafe`; Tier 2 enforces standard axioms and `!isUnsafe` on headline theorems; Tier 3 rejects `unsafe`, `implemented_by`, `extern`, and `csimp` across exported `.lean` sources. Paper 14 adds machine-checked specification sanity and implicit-conventions checks (`scripts/specification_checks.lean`).
 - **Specification review:** The Lean kernel verifies every logical step, while confirming that formal definitions faithfully match the original paper still relies on human review of `Statement.lean` and `REVIEW_GUIDE.md`.
 
 ## External Recognition & Ongoing Revisions
@@ -47,10 +49,10 @@ Every archived repository is checked with **zero `sorry`**, **zero custom axioms
 
 ## Machine-Readable Index (`catalog.jsonl`)
 
-[`catalog.jsonl`](catalog.jsonl) contains one UTF-8 JSON object per line (`schema_version: 1`, sorted by `paper_number` `1..13`), recording release tags, publication dates, arXiv/venue references, GitHub and Zenodo Concept/Version DOIs, Lean toolchain, non-script file/line counts, axiom modes, `Statement.lean` links, `leanchecker` CI flags, MIT license, and public recognition / revision status.
+[`catalog.jsonl`](catalog.jsonl) contains one UTF-8 JSON object per line (`schema_version: 1`, sorted by `paper_number` `1..14`), recording author ORCID, release tags, publication dates, arXiv/venue references, GitHub and Zenodo Concept/Version DOIs, Lean toolchain, non-script file/line counts, axiom modes, `Statement.lean` links, `leanchecker` CI flags, MIT license, and public recognition / revision status.
 
 ## AI-Assistance Disclosure
 
 Across these repositories, AI assistance was used extensively for proof exploration, Lean 4 formalization, exact Python verifier implementation, and manuscript drafting under my direction. Human authorship covered problem selection, soundness constraints, literature auditing, specification review against primary sources, attribution, and scope boundaries.
 
-Contact: kpclee22@gmail.com
+Contact: kpclee22@gmail.com | ORCID: [0009-0003-8085-8815](https://orcid.org/0009-0003-8085-8815)
