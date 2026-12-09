@@ -57,4 +57,4 @@ Every archived repository is checked with **zero `sorry`**, **zero custom axioms
 
 Across these repositories, AI assistance was used extensively for proof exploration, Lean 4 formalization, exact Python verifier implementation, and manuscript drafting under my direction. Human authorship covered problem selection, soundness constraints, literature auditing, specification review against primary sources, attribution, and scope boundaries.
 
-Contact: kpclee22@gmail.com | ORCID: [0009-0003-8085-8815](https://orcid.org/0009-0003-8085-8815)
+Open to research collaboration, independent Lean 4 specification/proof audits, and exact-certificate verification (LP/Farkas, polynomial/SOS, combinatorial bounds): kpclee22@gmail.com | ORCID: [0009-0003-8085-8815](https://orcid.org/0009-0003-8085-8815)
