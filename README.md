@@ -6,6 +6,7 @@
 ![Axioms](https://img.shields.io/badge/Kernel-0%20sorry%20%7C%20standard%20axioms%20only-brightgreen)
 [![Palomar Registry](https://img.shields.io/badge/Palomar-7%20indexed-blue)](#external-recognition--ongoing-revisions)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8085--8815-A6CE39)](https://orcid.org/0009-0003-8085-8815)
+[![VeriCrate Registry](https://img.shields.io/badge/VeriCrate-Lean%204%20Registry-teal)](https://vericrate.dev/registry)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
 Independent researcher collecting self-contained manuscripts, exact Python verification suites, and **Lean 4.36.0 + Mathlib4** formalizations across delegated play and proof-carrying contracts, coloring-channel capacity and trace monoids, audited persuasive calibration and swap-regret audits, low-depth total search complexity (`TFNP`/`PPAD`/`PPA`/`PLS`/`PPP`), collusion-resistant delegated authorization and mediated game theory, black-box selective evaluation and interactive proofs of proximity, Transformer expressivity and communication complexity, online algorithms and competitive analysis, scalable oversight and game-theoretic verification, polynomial optimization and real algebraic geometry, algorithmic game theory and contract theory, algebraic complexity, scheduling algorithms, parameterized and circuit complexity, proof complexity, extended formulations, association schemes, Ehrhart theory, and combinatorics.
@@ -72,4 +73,4 @@ Every archived repository is checked with **zero `sorry`**, **no custom axioms**
 
 Across these repositories, AI assistance was used extensively for proof exploration, Lean 4 formalization, exact Python verifier implementation, and manuscript drafting under my direction. Human authorship covered problem selection, soundness constraints, literature auditing, specification review against primary sources, attribution, and scope boundaries.
 
-Open to research collaboration, independent Lean 4 specification/proof audits, and exact-certificate verification (LP/Farkas, polynomial/SOS, combinatorial bounds): kpclee22@gmail.com | ORCID: [0009-0003-8085-8815](https://orcid.org/0009-0003-8085-8815)
+Open to research collaboration, independent Lean 4 specification/proof audits, and exact-certificate verification (LP/Farkas, polynomial/SOS, combinatorial bounds): kpclee22@gmail.com | ORCID: [0009-0003-8085-8815](https://orcid.org/0009-0003-8085-8815) | VeriCrate: [vericrate.dev/registry](https://vericrate.dev/registry)
